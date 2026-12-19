@@ -1,0 +1,101 @@
+City,Feature,Importance,Rank
+bangkok,numeric__accommodates,0.09168191494900473,1
+bangkok,numeric__bedrooms,0.0682773381517199,2
+bangkok,numeric__amenity_count,0.052794378166929806,3
+bangkok,numeric__minimum_nights,0.05035298813068571,4
+bangkok,categorical__host_response_time_within a day,0.040805338387198055,5
+bangkok,numeric__missingindicator_host_acceptance_rate,0.040513178377329956,6
+bangkok,numeric__missingindicator_bedrooms,0.03853937303470079,7
+bangkok,categorical__property_type_Entire villa,0.03639674461174635,8
+bangkok,categorical__neighbourhood_Bang Rak,0.033980084076930324,9
+bangkok,categorical__neighbourhood_Khlong Toei,0.031085185737052132,10
+cape_town,numeric__host_acceptance_rate,0.16481073973486318,1
+cape_town,categorical__property_type_Entire villa,0.1625460054153228,2
+cape_town,numeric__latitude,0.1243156537389283,3
+cape_town,numeric__accommodates,0.09336947610824885,4
+cape_town,numeric__longitude,0.08653349860582588,5
+cape_town,numeric__bedrooms,0.05672712888986082,6
+cape_town,numeric__minimum_nights,0.051227078497918604,7
+cape_town,numeric__amenity_count,0.044092551411406423,8
+cape_town,categorical__host_response_time_within an hour,0.03770555687017789,9
+cape_town,categorical__neighbourhood_Ward 54,0.0362788052725166,10
+hong_kong,numeric__bedrooms,0.09047090789785531,1
+hong_kong,numeric__accommodates,0.08874022394749312,2
+hong_kong,categorical__neighbourhood_Wan Chai,0.0609150786990793,3
+hong_kong,categorical__property_type_Private room in guest suite,0.04446662944234891,4
+hong_kong,numeric__amenity_count,0.041846411406797145,5
+hong_kong,categorical__property_type_Private room in apartment,0.032767298430644354,6
+hong_kong,numeric__maximum_nights,0.029517498763258643,7
+hong_kong,numeric__latitude,0.027992325150335392,8
+hong_kong,categorical__neighbourhood_Yau Tsim Mong,0.02688551901477682,9
+hong_kong,categorical__property_type_Private room in condominium,0.025472386090664247,10
+istanbul,numeric__missingindicator_host_acceptance_rate,0.07274559528919176,1
+istanbul,categorical__property_type_Entire serviced apartment,0.07169053969135428,2
+istanbul,numeric__latitude,0.06843014326960883,3
+istanbul,numeric__host_response_rate,0.06088259521758525,4
+istanbul,categorical__neighbourhood_Sisli,0.05983398051738204,5
+istanbul,numeric__amenity_count,0.053255268008276554,6
+istanbul,categorical__host_response_time_a few days or more,0.04999218452202626,7
+istanbul,numeric__accommodates,0.044999918655895844,8
+istanbul,categorical__host_identity_verified_t,0.03478562844927749,9
+istanbul,categorical__neighbourhood_Fatih,0.03347290773912427,10
+mexico_city,numeric__maximum_nights,0.1338403835395803,1
+mexico_city,numeric__accommodates,0.09326422331725892,2
+mexico_city,numeric__longitude,0.09198984791070602,3
+mexico_city,numeric__amenity_count,0.06734886319945595,4
+mexico_city,categorical__neighbourhood_Cuauhtemoc,0.059394006320707654,5
+mexico_city,numeric__missingindicator_host_acceptance_rate,0.05777172080301462,6
+mexico_city,numeric__missingindicator_host_response_rate,0.048351475965076496,7
+mexico_city,numeric__bedrooms,0.044946130640305205,8
+mexico_city,categorical__property_type_Private room in house,0.03878218375205572,9
+mexico_city,categorical__neighbourhood_Iztapalapa,0.03792262671904076,10
+new_york,numeric__longitude,0.1259120098575288,1
+new_york,numeric__latitude,0.1194680222852162,2
+new_york,numeric__accommodates,0.10562527550147545,3
+new_york,categorical__neighbourhood_Lower East Side,0.08934011762657727,4
+new_york,numeric__amenity_count,0.0813400709260901,5
+new_york,numeric__maximum_nights,0.036359916572578636,6
+new_york,numeric__bedrooms,0.03562683535554083,7
+new_york,categorical__property_type_Room in hotel,0.03336326102513888,8
+new_york,numeric__minimum_nights,0.02875303703597343,9
+new_york,numeric__host_response_rate,0.028457093111183506,10
+paris,numeric__accommodates,0.22721300548426945,1
+paris,numeric__bedrooms,0.07414637900523126,2
+paris,categorical__property_type_Entire villa,0.06601563148361572,3
+paris,categorical__property_type_Room in boutique hotel,0.03777209840038185,4
+paris,numeric__longitude,0.037190727662564295,5
+paris,numeric__latitude,0.03635431516337897,6
+paris,categorical__neighbourhood_Passy,0.027164737670536593,7
+paris,numeric__missingindicator_host_acceptance_rate,0.02677797966822951,8
+paris,numeric__amenity_count,0.026395261912480296,9
+paris,numeric__host_acceptance_rate,0.02230591226179765,10
+rio_de_janeiro,numeric__missingindicator_host_acceptance_rate,0.1376152371040717,1
+rio_de_janeiro,categorical__host_response_time_within a day,0.10326903834195747,2
+rio_de_janeiro,numeric__maximum_nights,0.08259583567381514,3
+rio_de_janeiro,numeric__longitude,0.07863617377894963,4
+rio_de_janeiro,numeric__host_response_rate,0.07520099862173851,5
+rio_de_janeiro,numeric__bedrooms,0.06276922057963899,6
+rio_de_janeiro,categorical__room_type_Entire place,0.04854616408896886,7
+rio_de_janeiro,numeric__accommodates,0.04521791991191486,8
+rio_de_janeiro,categorical__neighbourhood_Sao Cristovao,0.03824180908321274,9
+rio_de_janeiro,numeric__amenity_count,0.03377558382799392,10
+rome,numeric__latitude,0.18039784287071664,1
+rome,numeric__longitude,0.14274509461047327,2
+rome,numeric__amenity_count,0.1238478377463321,3
+rome,numeric__missingindicator_host_acceptance_rate,0.057401367431979565,4
+rome,categorical__room_type_Private room,0.05228431515491624,5
+rome,numeric__accommodates,0.05209412888019963,6
+rome,numeric__bedrooms,0.049837037025712544,7
+rome,categorical__host_identity_verified_f,0.04169727131794237,8
+rome,categorical__room_type_Hotel room,0.04097374969771068,9
+rome,categorical__property_type_Room in boutique hotel,0.029901466849384013,10
+sydney,numeric__accommodates,0.14603117630017584,1
+sydney,categorical__property_type_Entire house,0.11550607748398826,2
+sydney,numeric__bedrooms,0.11064979909543775,3
+sydney,categorical__property_type_Entire villa,0.06691340001227283,4
+sydney,numeric__longitude,0.04246631905190947,5
+sydney,numeric__amenity_count,0.02673037374614906,6
+sydney,numeric__latitude,0.02529470930371043,7
+sydney,numeric__maximum_nights,0.024407253589975766,8
+sydney,categorical__host_response_time_within a day,0.024126791354724637,9
+sydney,categorical__neighbourhood_Sydney,0.022076354664494122,10

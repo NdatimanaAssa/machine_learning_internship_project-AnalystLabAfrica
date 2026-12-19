@@ -2,3 +2,4 @@ venv/
 data/raw/*.csv
 !data/raw/*_data_dictionary.csv
 data/processed/
+models/
